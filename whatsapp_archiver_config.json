@@ -1,0 +1,21 @@
+{
+    "enabled": false,
+    "dry_run": false,
+    "scan_interval": 3,
+    "only_unread": true,
+    "ignore_groups": true,
+    "country_filter_mode": "all",
+    "target_country_codes": [],
+    "whitelist_numbers": [],
+    "ignore_keywords": [
+        "otp",
+        "code",
+        "verification",
+        "rider",
+        "delivery",
+        "parcel",
+        "bank",
+        "alert"
+    ],
+    "archive_history": []
+}
